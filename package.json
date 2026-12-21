@@ -1,0 +1,61 @@
+{
+  "name": "@r0computer/post-quantum",
+  "version": "0.8.0",
+  "description": "Post-quantum cryptography in plain JavaScript: ML-KEM (FIPS 203), ML-DSA (FIPS 204), SLH-DSA (FIPS 205), Falcon and the hybrid X-Wing KEM. Used by r0 for its post-quantum encryption and signatures.",
+  "files": [
+    "*.js",
+    "*.d.ts",
+    "src"
+  ],
+  "dependencies": {
+    "@noble/curves": "2.5.0",
+    "@noble/hashes": "2.5.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./_crystals.js": "./_crystals.js",
+    "./falcon.js": "./falcon.js",
+    "./hybrid.js": "./hybrid.js",
+    "./ml-dsa.js": "./ml-dsa.js",
+    "./ml-kem.js": "./ml-kem.js",
+    "./slh-dsa.js": "./slh-dsa.js",
+    "./utils.js": "./utils.js",
+    "./webcrypto.js": "./webcrypto.js"
+  },
+  "engines": {
+    "node": ">= 20.19.0"
+  },
+  "type": "module",
+  "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "sideEffects": false,
+  "license": "MIT",
+  "keywords": [
+    "ml-kem",
+    "ml-dsa",
+    "slh-dsa",
+    "kyber",
+    "dilithium",
+    "sphincs",
+    "fips203",
+    "fips204",
+    "fips205",
+    "falcon",
+    "xwing",
+    "pqc",
+    "post-quantum",
+    "public-key",
+    "crypto",
+    "cryptography"
+  ],
+  "author": "r0 <dev@r0.computer>",
+  "homepage": "https://r0.computer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0computer/r0-post-quantum.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
